@@ -1,6 +1,6 @@
 # Welcome to the TeleComponents Wiki!
 
-## What is it
+## What is it?
 TeleComponents is a minecraft moddification (mod) to add teleportation blocks which are easy to use and don't require power. The only thing that can stop you is your ability to find the resources to have infinite teleportation (and some cooldowns).
 
 ## Licence
