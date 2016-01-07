@@ -1,7 +1,7 @@
 # Welcome to the TeleComponents Wiki!
 
 ## What is it?
-TeleComponents is a minecraft moddification (mod) to add teleportation blocks which are easy to use and don't require power. The only thing that can stop you is your ability to find the resources to have infinite teleportation (and some cooldowns).
+TeleComponents is a minecraft modification (mod) to add teleportation blocks which are easy to use and don't require power. The only thing that can stop you is your ability to find the resources to have infinite teleportation (and some cooldowns). This mod also adds a bunch of other useful items and tools, including a teleingot with its own tools, weapons and armor. Other new blocks have been added such as compressed endstone and obsidian chunks.
 
 ## Licence
 TeleComponents is under a 'GNU GENERAL PUBLIC LICENSE Version 3' which means you can copy and use my code in your own creations but you must give credit for the original code in your project. This could by commenting where you originally got the code from (like here):
