@@ -12,3 +12,6 @@ TeleComponents is under a 'GNU GENERAL PUBLIC LICENSE Version 3' which means you
 Finally, I can not be held accounted for with any problems which you have with my code. If your computer breaks due to it, it is not my fault.
 
 Find more information here: [Choose a licence](http://choosealicense.com/licenses/gpl-3.0/)
+
+### Terms in this wiki
+TBC - To Be Created
